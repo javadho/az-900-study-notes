@@ -1,0 +1,12 @@
+# Private study material (third-party practice questions, copyrighted handouts)
+private/
+
+# Office temp / lock files
+~$*
+*.tmp
+*.lnk
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
